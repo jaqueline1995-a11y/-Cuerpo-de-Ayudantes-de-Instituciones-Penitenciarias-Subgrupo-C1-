@@ -1,0 +1,6 @@
+{
+  "name": "Opovisión Inteligente IIPP",
+  "description": "Simulador adaptativo de tests, supuestos prácticos y tutor de repaso de legislación penitenciaria para Ayudantes de Instituciones Penitenciarias (C1).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
